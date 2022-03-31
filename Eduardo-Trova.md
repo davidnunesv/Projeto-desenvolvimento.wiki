@@ -1,0 +1,1 @@
+Me chamo Eduardo, e desde pequeno sempre gostei muito da área da computação, com o tempo fui pegando gosto e escolhi cursar sistemas da informação, procuro me especificar na área de front end ou de banco de dados, e me aprofundar cada vez mais para não ficar desatualizado e poder ajudar empresas em suas devidas necessidades
