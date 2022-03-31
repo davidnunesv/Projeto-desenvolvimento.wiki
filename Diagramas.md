@@ -15,7 +15,6 @@ Primeira versão -
 Documento completo com diagrama de casos de uso - [Casos de uso completo atualizado.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392589/Casos.de.uso.completo.atualizado.pdf)
 -------------------------------------------------------------------------------
 ## Casos de uso especificados
--------------------------------------------------------------------------------
 Caso pagar serviço - [Caso de Pagar Serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392601/Caso.de.Pagar.Servico.pdf)
 -------------------------------------------------------------------------------
 Caso solicitar serviço - [Caso de Solicita Serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392602/Caso.de.Solicita.Servico.pdf)
