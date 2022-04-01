@@ -2,7 +2,8 @@
 ### Modelo de domínio 
  Primeira versão - ![Modelo de dominio](https://user-images.githubusercontent.com/89115575/161132241-fdc341fb-11bb-4e71-bac6-ce9e8712645b.png)
 -------------------------------------------------------------------------------
-
+Segunda versão - ![Modelo de dominio segunda versão](https://user-images.githubusercontent.com/89115575/161169083-27b64b9b-4e42-4756-827f-a3b4b6b3008a.png)
+-------------------------------------------------------------------------------
 
 
 
