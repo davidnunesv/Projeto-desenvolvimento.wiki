@@ -1,35 +1,43 @@
+***
 
 ### Modelo de domínio 
- Primeira versão - ![Modelo de dominio](https://user-images.githubusercontent.com/89115575/161132241-fdc341fb-11bb-4e71-bac6-ce9e8712645b.png)
+ * Primeira versão 
+
+![Modelo de dominio](https://user-images.githubusercontent.com/89115575/161132241-fdc341fb-11bb-4e71-bac6-ce9e8712645b.png)
 -------------------------------------------------------------------------------
-Segunda versão - ![Modelo de dominio segunda versão](https://user-images.githubusercontent.com/89115575/161169398-c371bb43-5914-4ade-bd90-cb11dd3185a5.png)
+### Modelo de domínio 
+* Segunda versão  
+
+![Modelo de dominio segunda versão](https://user-images.githubusercontent.com/89115575/161169398-c371bb43-5914-4ade-bd90-cb11dd3185a5.png)
 -------------------------------------------------------------------------------
 
 
 
 ### Diagrama de atividades
-Primeira versão - 
+* Primeira versão  
+
 ![Diagrama de atividades](https://user-images.githubusercontent.com/89115575/161132800-1b783aa7-331d-4f84-b87b-9ceee462eee0.png)
 -------------------------------------------------------------------------------
 
-### Casos de uso 
-Documento completo com diagrama de casos de uso - [Casos de uso completo atualizado.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392589/Casos.de.uso.completo.atualizado.pdf)
+# Casos de uso 
+Diagrama de casos de uso - [Casos de uso completo atualizado.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392589/Casos.de.uso.completo.atualizado.pdf)
 -------------------------------------------------------------------------------
-### Casos de uso especificados
-Caso pagar serviço - [Caso de Pagar Serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392601/Caso.de.Pagar.Servico.pdf)
+## Casos de uso de negócios 
+* Caso pagar serviço [Caso de Pagar Serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392601/Caso.de.Pagar.Servico.pdf)
 -------------------------------------------------------------------------------
-Caso solicitar serviço - [Caso de Solicita Serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392602/Caso.de.Solicita.Servico.pdf)
+* Caso solicitar serviço [Caso de Solicita Serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392602/Caso.de.Solicita.Servico.pdf)
 -------------------------------------------------------------------------------
-Caso avaliar serviço - [Caso de Avalia Serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392605/Caso.de.Avalia.Servico.pdf)
+* Caso avaliar serviço - [Caso de Avalia Serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392605/Caso.de.Avalia.Servico.pdf)
 -------------------------------------------------------------------------------
-### Protótipo de três casos de uso
-Protótipo pagar serviço (primeira versão; Feito por David Nunes) - [Prototipo pagar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393687/Prototipo.pagar.servico.pdf)
+# Protótipo de três casos de uso
+* Protótipo pagar serviço (primeira versão) - [Prototipo pagar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393687/Prototipo.pagar.servico.pdf)
 -------------------------------------------------------------------------------
-Protótipo solicitar serviço (primeira versão) - [Prototipo solicitar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393698/Prototipo.solicitar.servico.pdf)
+* Protótipo solicitar serviço (primeira versão) - [Prototipo solicitar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393698/Prototipo.solicitar.servico.pdf)
 -------------------------------------------------------------------------------
-Protótipo avaliar serviço (primeira versão) - [Prototipo avaliar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393706/Prototipo.avaliar.servico.pdf)
+* Protótipo avaliar serviço (primeira versão) - [Prototipo avaliar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393706/Prototipo.avaliar.servico.pdf)
 -------------------------------------------------------------------------------
 
 
 
- 
+
+
