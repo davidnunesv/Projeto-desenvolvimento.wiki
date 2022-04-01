@@ -22,7 +22,8 @@
 ## Diagrama de atividades 2.0
 * Segunda versão  
 
-![Diagrama de atividades](https://user-images.githubusercontent.com/89115575/161132800-1b783aa7-331d-4f84-b87b-9ceee462eee0.png)
+![Modelo de atividades drawio](https://user-images.githubusercontent.com/89115575/161181351-bb41334b-2f45-445c-bfbf-346cba38762a.png)
+
 -------------------------------------------------------------------------------
 
 ## Casos de uso 
