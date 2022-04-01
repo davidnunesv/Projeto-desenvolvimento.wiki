@@ -8,7 +8,8 @@
 ## Modelo de domínio 2.0
 * Segunda versão  
 
-![Modelo de dominio segunda versão](https://user-images.githubusercontent.com/89115575/161169398-c371bb43-5914-4ade-bd90-cb11dd3185a5.png)
+![Diagrama de dominio Atualizado 2 0](https://user-images.githubusercontent.com/89115575/161182147-86ba33e4-3e6d-468a-992f-5dd31f07e1c8.png)
+
 -------------------------------------------------------------------------------
 
 
