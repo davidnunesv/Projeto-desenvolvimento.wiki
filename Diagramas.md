@@ -5,7 +5,7 @@
 
 ![Modelo de dominio](https://user-images.githubusercontent.com/89115575/161132241-fdc341fb-11bb-4e71-bac6-ce9e8712645b.png)
 -------------------------------------------------------------------------------
-### Modelo de domínio 
+### Modelo de domínio 2.0
 * Segunda versão  
 
 ![Modelo de dominio segunda versão](https://user-images.githubusercontent.com/89115575/161169398-c371bb43-5914-4ade-bd90-cb11dd3185a5.png)
@@ -15,6 +15,12 @@
 
 ### Diagrama de atividades
 * Primeira versão  
+
+![Diagrama de atividades](https://user-images.githubusercontent.com/89115575/161132800-1b783aa7-331d-4f84-b87b-9ceee462eee0.png)
+-------------------------------------------------------------------------------
+
+### Diagrama de atividades 2.0
+* Segunda versão  
 
 ![Diagrama de atividades](https://user-images.githubusercontent.com/89115575/161132800-1b783aa7-331d-4f84-b87b-9ceee462eee0.png)
 -------------------------------------------------------------------------------
