@@ -1,6 +1,7 @@
 ***
 
-## Modelo de domínio 
+## Modelo de domínio
+* Versão oficial 
 
 ![Modelo de dominio](https://user-images.githubusercontent.com/89115575/161132241-fdc341fb-11bb-4e71-bac6-ce9e8712645b.png)
 
@@ -9,6 +10,7 @@
 
 
 ## Diagrama de atividades
+* Versão oficial 
 
 ![Modelo de atividades drawio](https://user-images.githubusercontent.com/89115575/161185933-a2476681-e13b-49ec-8bad-728d042ec3a7.png)
 
