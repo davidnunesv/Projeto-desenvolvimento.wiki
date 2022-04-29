@@ -26,7 +26,7 @@
 -------------------------------------------------------------------------------
 * Caso solicitar serviço [Caso.de.Solicita.Servico2.0.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8594445/Caso.de.Solicita.Servico2.0.pdf)
 -------------------------------------------------------------------------------
-* Caso avaliar serviço - [Caso de Avalia Serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392605/Caso.de.Avalia.Servico.pdf)
+* Caso avaliar serviço - [Caso.de.Avalia.Servico.2.0pdf.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8594548/Caso.de.Avalia.Servico.2.0pdf.pdf)
 -------------------------------------------------------------------------------
 ## Protótipo de três casos de uso
 * Protótipo pagar serviço (primeira versão) - [Prototipo pagar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393687/Prototipo.pagar.servico.pdf)
