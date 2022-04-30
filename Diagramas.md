@@ -22,19 +22,18 @@
 * Casos de uso GetService [Casos de uso completo atualizado.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8392589/Casos.de.uso.completo.atualizado.pdf)
 -------------------------------------------------------------------------------
 ## Casos de uso de negócios 
-* Caso pagar serviço [Caso.de.Pagar.Servico2.0.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8594143/Caso.de.Pagar.Servico2.0.pdf)
+* Caso Pagar serviço - [Caso.de.Pagar.Servico.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8596195/Caso.de.Pagar.Servico.pdf)
+---------------------------
+* Caso Solicitar serviço - [Caso.de.Solicita.Servico.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8596196/Caso.de.Solicita.Servico.pdf)
 -------------------------------------------------------------------------------
-* Caso solicitar serviço [Caso.de.Solicita.Servico2.0.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8594445/Caso.de.Solicita.Servico2.0.pdf)
--------------------------------------------------------------------------------
-* Caso avaliar serviço - [Caso.de.Avalia.Servico.2.0pdf.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8594548/Caso.de.Avalia.Servico.2.0pdf.pdf)
+* Caso Feedback - [Caso.de.Feedback.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8596199/Caso.de.Feedback.pdf)
 -------------------------------------------------------------------------------
 ## Protótipo de três casos de uso
-* Protótipo pagar serviço - [Prototipo pagar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393687/Prototipo.pagar.servico.pdf)
+* Protótipo Pagar serviço - [Prototipo pagar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393687/Prototipo.pagar.servico.pdf)
 -------------------------------------------------------------------------------
-* Protótipo solicitar serviço - [Prototipo solicitar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393698/Prototipo.solicitar.servico.pdf)
+* Protótipo Solicitar serviço - [Prototipo solicitar serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8393698/Prototipo.solicitar.servico.pdf)
 -------------------------------------------------------------------------------
-* Protótipo avaliar serviço - 
-[Prototipo avaliar serviço2.0.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8594556/Prototipo.avaliar.servico2.0.pdf)
+* Protótipo Feedback- [Prototipo avaliar serviço2.0.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8594556/Prototipo.avaliar.servico2.0.pdf)
 
 -------------------------------------------------------------------------------
 
