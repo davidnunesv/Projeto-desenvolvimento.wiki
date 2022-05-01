@@ -19,7 +19,7 @@
 
 ## Casos de uso 
 ## Diagrama de casos de uso 
-* Casos de uso GetService [Casos.de.uso.completo.atualizado ofc.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8598110/Casos.de.uso.completo.atualizado.ofc.pdf)
+* Casos de uso GetService - [Casos.de.uso.completo.atualizado ofc.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8598110/Casos.de.uso.completo.atualizado.ofc.pdf)
 -------------------------------------------------------------------------------
 ## Casos de uso de negócios 
 * Caso Pagar serviço - [Caso.de.Uso.Pagar.Servico.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8597856/Caso.de.Uso.Pagar.Servico.pdf)
