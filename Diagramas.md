@@ -39,6 +39,8 @@
 * Diagrama de Sequência sobre o caso de uso Pagar serviço -![Diagrama de sequencia Pagar serviço](https://user-images.githubusercontent.com/89115575/166123619-e97f1f70-8042-4c2a-bdf0-5afb58ca77d7.png)
 -------------------------------------------------------------------------------
 * Diagrama de Sequência sobre o caso de uso Feedback -![Diagrama em branco (1)](https://user-images.githubusercontent.com/101683741/166127778-1a6a95aa-8d94-44ca-859d-e76511f37b6e.png)
+-------------------------------------------------------------------------------
+* Diagrama de Sequência sobre o caso de uso Solicitar Serviço -![solicitar_servico_sequencia drawio](https://user-images.githubusercontent.com/89115575/166129028-cf935502-4d51-42c7-a1e5-e28c7ca4f80c.png)
 
 
 
