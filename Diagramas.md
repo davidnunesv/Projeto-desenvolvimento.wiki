@@ -40,7 +40,8 @@
 -------------------------------------------------------------------------------
 * Diagrama de Sequência sobre o caso de uso Feedback -![Diagrama em branco (1)](https://user-images.githubusercontent.com/101683741/166127778-1a6a95aa-8d94-44ca-859d-e76511f37b6e.png)
 -------------------------------------------------------------------------------
-* Diagrama de Sequência sobre o caso de uso Solicitar Serviço -![solicitar_servico_sequencia drawio](https://user-images.githubusercontent.com/89115575/166129028-cf935502-4d51-42c7-a1e5-e28c7ca4f80c.png)
+* Diagrama de Sequência sobre o caso de uso Solicitar Serviço -![solicitar_servico_sequencia drawio (1)](https://user-images.githubusercontent.com/89115575/166129128-5f8010b4-b4f3-4092-9e5c-7b10e088d100.png)
+
 
 
 
