@@ -44,7 +44,8 @@
 -------------------------------------------------------------------------------
 * Diagrama de Classe sobre Pagar Serviço -![Diagrama de classe ( Pagar seriviço)](https://user-images.githubusercontent.com/89115575/167319961-63d7ca11-201c-438d-bb3e-8050399b21ff.png)
 -------------------------------------------------------------------------------
-* Diagrama de Classe sobre Feedback do Serviço - ![Diagrama de classe ( Feedback do seriviço)](https://user-images.githubusercontent.com/89115575/167319976-5bba9a7a-0540-4697-816e-e707d43a3e93.png)
+* Diagrama de Classe sobre Feedback do Serviço -
+ ![Diagrama de classe ( Feedback do seriviço)](https://user-images.githubusercontent.com/89115575/167319976-5bba9a7a-0540-4697-816e-e707d43a3e93.png)
 -------------------------------------------------------------------------------
 * Diagrama de Classe sobre Pagar Serviço - ![Diagrama de classe ( Pagar seriviço)](https://user-images.githubusercontent.com/89115575/167319983-73836055-3a6a-4483-a96f-3d322737fc94.png)
 
