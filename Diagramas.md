@@ -42,11 +42,9 @@
 -------------------------------------------------------------------------------
 * Diagrama de Sequência sobre o caso de uso Solicitar Serviço -![solicitar_servico_sequencia drawio (1)](https://user-images.githubusercontent.com/89115575/166129128-5f8010b4-b4f3-4092-9e5c-7b10e088d100.png)
 -------------------------------------------------------------------------------
-* Diagrama de Classe sobre Pagar Serviço -![Diagrama de classe ( Pagar seriviço)](https://user-images.githubusercontent.com/89115575/167319961-63d7ca11-201c-438d-bb3e-8050399b21ff.png)
--------------------------------------------------------------------------------
-* Diagrama de Classe sobre Feedback do Serviço -
-
-![Diagrama de classe ( Feedback do seriviço)](https://user-images.githubusercontent.com/89115575/167319976-5bba9a7a-0540-4697-816e-e707d43a3e93.png)
+* Diagrama de Classe sobre Pagar Serviço -![Diagrama de classe ( Pagar seriviço)](https://user-images.githubusercontent.com/89115575/170504551-9dd04e17-4804-488e-9660-4a00373c84bd.png)
+--------------------------------------------------------------------------------
+* Diagrama de Classe sobre Feedback do Serviço -![Diagrama de classe ( Feedback do seriviço)](https://user-images.githubusercontent.com/89115575/167319976-5bba9a7a-0540-4697-816e-e707d43a3e93.png)
 -------------------------------------------------------------------------------
 * Diagrama de Classe sobre Solicitar Serviço - ![Diagrama de classe ( Solicitar Serviço)](https://user-images.githubusercontent.com/89115575/167320460-86b24b3c-11f1-413d-bdc8-7758804ad173.png)
 
