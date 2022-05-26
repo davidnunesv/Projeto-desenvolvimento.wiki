@@ -36,7 +36,7 @@
 * Protótipo Feedback- [Prototipo feedback serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8597102/Prototipo.feedback.servico.pdf)
 -------------------------------------------------------------------------------
 ## Diagramas de Sequência
-* Diagrama de Sequência sobre o caso de uso Pagar serviço -![Diagrama de sequencia Pagar serviço](https://user-images.githubusercontent.com/89115575/166123619-e97f1f70-8042-4c2a-bdf0-5afb58ca77d7.png)
+* Diagrama de Sequência sobre o caso de uso Pagar serviço -![Diagrama de sequencia Pagar serviço2 0](https://user-images.githubusercontent.com/89115575/170501669-89b72edf-f591-49ec-abf0-f1fe0d3f9663.png)
 -------------------------------------------------------------------------------
 * Diagrama de Sequência sobre o caso de uso Feedback -![Diagrama em branco (1)](https://user-images.githubusercontent.com/101683741/166127778-1a6a95aa-8d94-44ca-859d-e76511f37b6e.png)
 -------------------------------------------------------------------------------
