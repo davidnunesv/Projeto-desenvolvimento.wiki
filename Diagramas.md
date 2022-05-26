@@ -39,7 +39,7 @@
 ## Diagramas de Sequência
 * Diagrama de Sequência sobre o caso de uso Pagar serviço -[DiagramaSequenciaPagarServiço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8780014/DiagramaSequenciaPagarServico.pdf)
 -------------------------------------------------------------------------------
-* Diagrama de Sequência sobre o caso de uso Feedback -![Diagrama em branco (1)](https://user-images.githubusercontent.com/101683741/166127778-1a6a95aa-8d94-44ca-859d-e76511f37b6e.png)
+* Diagrama de Sequência sobre o caso de uso Feedback - [Diagrama em branco (1).pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8782740/Diagrama.em.branco.1.pdf)
 -------------------------------------------------------------------------------
 * Diagrama de Sequência sobre o caso de uso Solicitar Serviço -[DiagramaSequenciaSolicitarServiço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8780016/DiagramaSequenciaSolicitarServico.pdf)
 -------------------------------------------------------------------------------
