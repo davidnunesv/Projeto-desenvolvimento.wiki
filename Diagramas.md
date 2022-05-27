@@ -3,7 +3,7 @@
 ## Modelo de domínio
 * Versão oficial 
 
-![Modelo de Dominio 10 00](https://user-images.githubusercontent.com/89115575/170518883-f8e68be3-66e2-4654-b41e-9c5ad875ad48.png)
+![Diagrama de dominio 10000](https://user-images.githubusercontent.com/89115575/170611669-0e310841-67ea-440f-84f2-3b10d2efc960.png)
 
 
 
