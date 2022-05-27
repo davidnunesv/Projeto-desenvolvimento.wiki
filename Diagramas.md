@@ -51,7 +51,8 @@
 -------------------------------------------------------------------------------
 ## Diagramas de Componente - ![Diagrama de Componente](https://user-images.githubusercontent.com/89115575/170604247-d9c5f71c-9949-4668-bfe1-26616ac6f5ec.png)
  -------------------------------------------------------------------------------
-## Diagrama em Camadas - ![Diagrama em Camada](https://user-images.githubusercontent.com/89115575/170611474-6315bb15-ea49-444e-a1ad-d1301a0710d9.png)
+## Diagrama em Camadas - 
+![Diagrama em Camada](https://user-images.githubusercontent.com/89115575/170611474-6315bb15-ea49-444e-a1ad-d1301a0710d9.png)
 
 
 
