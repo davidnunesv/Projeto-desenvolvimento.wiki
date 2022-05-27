@@ -48,7 +48,9 @@
 * Diagrama de Classe sobre Feedback do Serviço -![Diagrama de classe ( Feedback do seriviço)](https://user-images.githubusercontent.com/89115575/167319976-5bba9a7a-0540-4697-816e-e707d43a3e93.png)
 -------------------------------------------------------------------------------
 * Diagrama de Classe sobre Solicitar Serviço -![Diagrama de classe ( Solicitar Serviço)](https://user-images.githubusercontent.com/89115575/170516582-1bd2b717-102f-41f7-9d5c-f7c860a6ff31.png)
-
+-------------------------------------------------------------------------------
+## Diagramas de Sequência
+* Diagrama de Componente - ![Diagrama de Componente](https://user-images.githubusercontent.com/89115575/170604247-d9c5f71c-9949-4668-bfe1-26616ac6f5ec.png)
 
 
 
