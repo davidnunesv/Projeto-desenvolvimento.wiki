@@ -45,7 +45,7 @@
 -------------------------------------------------------------------------------
 * Diagrama de Sequência sobre o caso de uso Solicitar Serviço -[diagrama_sequencia_solicitar2.0.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8849507/diagrama_sequencia_solicitar2.0.pdf)
 -------------------------------------------------------------------------------
-* Diagrama de Classe sobre Pagar Serviço -![Diagrama de classe ( Pagar seriviço)](https://user-images.githubusercontent.com/89115575/172282859-5d6f39c1-1396-4472-ba2c-64328d721556.png)
+* Diagrama de Classe sobre Pagar Serviço -![Diagrama de classe ( Pagar seriviço)](https://user-images.githubusercontent.com/89115575/172284189-7e5483a4-a33d-4749-8d94-c8ece34579d1.png)
 
 --------------------------------------------------------------------------------
 * Diagrama de Classe sobre Feedback do Serviço -![Diagrama de classe ( Feedback do seriviço)](https://user-images.githubusercontent.com/89115575/172283954-eb5e8b8f-fa8f-42bc-a049-28c01940b3e6.png)
