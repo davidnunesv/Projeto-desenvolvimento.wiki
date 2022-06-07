@@ -54,7 +54,7 @@
 * Diagrama de Classe sobre Solicitar Serviço -![Diagrama de Classe 2 0( Solicitar Serviço )](https://user-images.githubusercontent.com/89115575/172280116-93d7bb22-f53c-4bf1-8102-1a0dfb51f762.png)
 
 -------------------------------------------------------------------------------
-## Diagramas de Componente - ![Diagrama de Componente](https://user-images.githubusercontent.com/89115575/172282964-63b9e149-2f6e-44dd-a13f-233d81453f32.png)
+## Diagramas de Componente -![Diagrama de Componente](https://user-images.githubusercontent.com/89115575/172283282-b7461ea0-4bad-4a89-9d8b-9aa30e232368.png)
 
  -------------------------------------------------------------------------------
 ## Diagrama em Camadas - 
