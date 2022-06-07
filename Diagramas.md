@@ -37,18 +37,19 @@
 * Protótipo Feedback- [Prototipo feedback serviço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8597102/Prototipo.feedback.servico.pdf)
 -------------------------------------------------------------------------------
 ## Diagramas de Sequência
-* Diagrama de Sequência sobre o caso de uso Pagar serviço -[DiagramaSequenciaPagarServiço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8780014/DiagramaSequenciaPagarServico.pdf)
+* Diagrama de Sequência sobre o caso de uso Pagar serviço -[diagrama_sequencia_pagar2.0.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8849504/diagrama_sequencia_pagar2.0.pdf)
 -------------------------------------------------------------------------------
 * Diagrama de Sequência sobre o caso de uso Feedback - [DiagramaSequenciaFeedback.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8782745/DiagramaSequenciaFeedback.pdf)
 -------------------------------------------------------------------------------
-* Diagrama de Sequência sobre o caso de uso Solicitar Serviço -[DiagramaSequenciaSolicitarServiço.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8780016/DiagramaSequenciaSolicitarServico.pdf)
+* Diagrama de Sequência sobre o caso de uso Solicitar Serviço -[diagrama_sequencia_solicitar2.0.pdf](https://github.com/davidnunesv/Projeto-desenvolvimento/files/8849507/diagrama_sequencia_solicitar2.0.pdf)
 -------------------------------------------------------------------------------
-* Diagrama de Classe sobre Pagar Serviço -![Diagrama de classe ( Pagar seriviço)](https://user-images.githubusercontent.com/89115575/170517554-47c729d9-ac58-4448-9205-fbee7178ad35.png)
+* Diagrama de Classe sobre Pagar Serviço -![Diagrama de classe ( Pagar seriviço)](https://user-images.githubusercontent.com/89115575/172280044-f2743b66-88a6-4c84-85fe-4645198644f1.png)
 --------------------------------------------------------------------------------
 * Diagrama de Classe sobre Feedback do Serviço -![Diagrama de classe ( Feedback do seriviço)](https://user-images.githubusercontent.com/89115575/170612493-4870db07-0e4a-47bf-a6ff-94a4a84b8845.png)
 
 -------------------------------------------------------------------------------
-* Diagrama de Classe sobre Solicitar Serviço -![Diagrama de classe ( Solicitar Serviço)](https://user-images.githubusercontent.com/89115575/170516582-1bd2b717-102f-41f7-9d5c-f7c860a6ff31.png)
+* Diagrama de Classe sobre Solicitar Serviço -![Diagrama de Classe 2 0( Solicitar Serviço )](https://user-images.githubusercontent.com/89115575/172280116-93d7bb22-f53c-4bf1-8102-1a0dfb51f762.png)
+
 -------------------------------------------------------------------------------
 ## Diagramas de Componente - ![Diagrama de Componente](https://user-images.githubusercontent.com/89115575/170604247-d9c5f71c-9949-4668-bfe1-26616ac6f5ec.png)
  -------------------------------------------------------------------------------
