@@ -4,7 +4,7 @@
 
  # _Eduardo Trova_
   
-  Atualmente curso sistemas de informação, sempre gostei muito do mundo da computação, e desde então decindi me aprofundar nas áreas de front end e de banco de dados, para que futuramente, eu consiga ajudar empresas a resolver suas respectivas dificuldades, procuro sempre me aprofundar mais para não ficar desatualizado.
+  Atualmente curso sistemas de informação, sempre gostei muito do mundo da computação, e desde então decidi me aprofundar nas áreas de front end e de banco de dados, para que futuramente, eu consiga ajudar empresas a resolver suas respectivas dificuldades, procuro sempre me aprofundar mais para não ficar desatualizado, e estou disposto a aprender qualquer tipo de conteúdo que me for passado para alcançar esse sonho.
 
   # _Victor Andrade_
 
